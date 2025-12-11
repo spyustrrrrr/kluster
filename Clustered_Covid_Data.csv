@@ -1,0 +1,35 @@
+Provinsi,Kasus_Terkonfirmasi_Akumulatif,KMeans_Cluster,AHC_Cluster
+Aceh,7797.0,0,1
+Bali,12519.0,0,1
+Banten,10554.0,0,1
+Kepulauan Bangka Belitung,777.0,0,1
+Bengkulu,1294.0,0,1
+Daerah Istimewa Yogyakarta,4399.0,0,1
+DKI Jakarta,115174.0,1,0
+Jambi,1399.0,0,1
+Jawa Barat,42572.0,2,2
+Jawa Tengah,39788.0,2,2
+Jawa Timur,55575.0,1,0
+Kalimantan Barat,2035.0,0,1
+Kalimantan Timur,16384.0,0,1
+Kalimantan Tengah,4801.0,0,1
+Kalimantan Selatan,12365.0,0,1
+Kalimantan Utara,928.0,0,1
+Kepulauan Riau,4640.0,0,1
+Nusa Tenggara Barat,4314.0,0,1
+Sumatera Selatan,8534.0,0,1
+Sumatera Barat,16709.0,0,1
+Sulawesi Utara,5827.0,0,1
+Sumatera Utara,14051.0,0,1
+Sulawesi Tenggara,5529.0,0,1
+Sulawesi Selatan,19060.0,0,1
+Sulawesi Tengah,1126.0,0,1
+Lampung,2445.0,0,1
+Riau,16170.0,0,1
+Maluku Utara,2275.0,0,1
+Maluku,4073.0,0,1
+Papua Barat,4615.0,0,1
+Papua,9408.0,0,1
+Sulawesi Barat,1295.0,0,1
+Nusa Tenggara Timur,805.0,0,1
+Gorontalo,3054.0,0,1
